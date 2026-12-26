@@ -82,7 +82,7 @@ class VideoHandler:
             carrier_frame_length: float,
             carrier_framecount: int,
             output_framecount: int,
-            image_format: string
+            image_format: str
         ):
         self.output_frame_count = output_framecount
 
